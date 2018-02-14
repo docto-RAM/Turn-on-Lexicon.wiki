@@ -1,0 +1,14 @@
+-	Visual Studio 2017 IDE
+-	patterns MVP (Windows Forms)
+-	three data sources which are based on CSV, Entity Framework Database First and Entity Framework Code First
+-	class hierarchy, polymorphism
+-	partial classes
+-	own attributes
+-	multithreading with using Thread, Task, async & await, SynchronizationContext, Mutex
+-	generic collections
+-	LINQ
+-	operator overloading
+-	regular expressions
+-	GC
+-	switch-like structure based on delegates (my own development)
+
